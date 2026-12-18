@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="is-locked">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#E8DDC8">
+  <title>Uma carta para você</title>
+
+  <!-- Fontes (opcionais). Sem internet, o CSS usa fontes cursivas e serifadas do próprio sistema. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Dancing+Script:wght@400;500;600&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page">
+
+    <!-- ===================== ENVELOPE ===================== -->
+    <section class="envelope-stage" aria-label="Envelope fechado">
+      <div class="envelope-scene">
+        <div class="envelope-intro">
+
+          <button class="envelope" type="button"
+                  aria-label="Abrir o envelope e ler a carta"
+                  aria-describedby="envelope-hint">
+            <span class="envelope__shadow" aria-hidden="true"></span>
+
+            <!-- Fundo interno do envelope -->
+            <span class="envelope__back" aria-hidden="true"></span>
+
+            <!-- Folha guardada dentro do envelope -->
+            <span class="envelope__paper" aria-hidden="true">
+              <span class="envelope__paper-face paper"></span>
+            </span>
+
+            <!-- Frente do envelope: abas laterais e aba inferior -->
+            <span class="envelope__pocket" aria-hidden="true">
+              <span class="pocket__piece pocket__piece--left"></span>
+              <span class="pocket__piece pocket__piece--right"></span>
+              <span class="pocket__piece pocket__piece--bottom"></span>
+            </span>
+
+            <!-- Sombra projetada pela aba superior -->
+            <span class="envelope__flap-shadow" aria-hidden="true"></span>
+
+            <!-- Aba superior (gira para trás ao abrir) -->
+            <span class="envelope__flap" aria-hidden="true">
+              <span class="flap__face flap__face--front"></span>
+              <span class="flap__face flap__face--inside"></span>
+            </span>
+
+            <!-- Selo de cera (duas metades que se rompem) -->
+            <span class="envelope__seal" aria-hidden="true">
+              <span class="seal__half seal__half--left">
+                <span class="seal__disc">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </span>
+              </span>
+              <span class="seal__half seal__half--right">
+                <span class="seal__disc">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </span>
+              </span>
+            </span>
+          </button>
+
+          <p class="envelope-hint" id="envelope-hint">
+            <span class="envelope-hint__text">
+              Uma pequena surpresa para você.
+              <span class="envelope-hint__action">Clique para abrir.</span>
+            </span>
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CARTA ===================== -->
+    <!-- O texto é inserido pelo js/script.js (objeto CARTA, no topo do arquivo). -->
+    <section class="letter-view" aria-label="Carta" aria-hidden="true" inert>
+      <div class="letter-frame">
+        <article class="letter paper" id="letter" tabindex="-1" aria-label="Carta de aniversário">
+          <div class="letter__content" id="letter-content"></div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
