@@ -10,21 +10,21 @@
      - assinatura: seu nome ou apelido. Deixe '' (vazio) para não exibir.
      ========================================================================== */
   const CARTA = {
-    saudacao: 'Para você,',
+    saudacao: 'Queridos noivos! ❤️',
 
     paragrafos: [
-      'Hoje é o seu dia, e eu poderia simplesmente desejar feliz aniversário. Mas, antes de qualquer desejo, eu queria começar agradecendo.',
+      'Que alegria poder fazer parte de um momento tão especial na vida de vocês!',
 
-      'Agradecer por você ser exatamente quem é. Por cada conversa, cada risada e cada momento em que a sua presença deixou tudo mais leve. Às vezes a gente não percebe o tamanho do bem que faz na vida de alguém, então deixo aqui, por escrito: você faz muito bem para mim.',
+      'Uma história de 25 anos merece ser celebrada com muito amor! Que essa nova etapa seja repleta de ainda mais cumplicidade, carinho, respeito e companheirismo. Que Deus continue abençoando a união de vocês, iluminando seus caminhos e estando presente em cada momento dessa caminhada.',
 
-      'Agradeço pela paciência, pelo cuidado nos pequenos detalhes e pelo jeito sincero de estar por perto, nos dias bons e também nos difíceis. Ter você na minha vida é um presente que eu não me canso de reconhecer.',
+      'Que nunca faltem motivos para sorrir, abraços para acolher, paciência nos dias difíceis e muito amor para compartilhar.',
 
-      'Que este novo ano chegue com calma, com saúde e com muitos motivos para sorrir. Que a vida devolva a você todo o carinho que você espalha por aí, e que nunca falte quem lembre o quanto você é especial.',
+      'Este presente é uma pequena lembrança, mas vai acompanhado de muito carinho e dos nossos melhores desejos para vocês.',
 
-      'Feliz aniversário. Que sorte a minha ter você fazendo parte da minha história.'
+      'Que Deus abençoe sempre essa linda história de amor! Muitas felicidades ao casal! ❤️'
     ],
 
-    despedida: 'Com todo o meu carinho e gratidão,',
+    despedida: 'Com carinho,',
 
     assinatura: ''
   };
