@@ -26,7 +26,7 @@
 
     despedida: 'Com carinho,',
 
-    assinatura: ''
+    assinatura: 'Fabi, Camila, Hanna e agregados'
   };
 
   /* Durações de cada etapa (em milissegundos) */
